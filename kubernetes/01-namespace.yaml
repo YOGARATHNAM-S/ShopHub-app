@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shophub
+  labels:
+    name: shophub
+    environment: production
